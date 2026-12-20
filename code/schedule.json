@@ -1,0 +1,9 @@
+{
+  "weekdays": [0, 1, 2, 3, 4],
+  "groups": {
+    "morning": [[10, 12]],
+    "afternoon": [[14, 16]],
+    "split": [[10, 11], [15, 16]]
+  },
+  "students": {"s1":"morning", "s2":"afternoon", "s3":"split", "s4":"morning", "s5":"afternoon", "s6":"split", "s7":"morning", "s8":"afternoon", "s9":"morning", "s10":"split"}
+}
